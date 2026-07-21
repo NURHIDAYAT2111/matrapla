@@ -1,0 +1,7 @@
+/* Image asset: 1551632811-5.jpg
+ * Original URL: https://images.unsplash.com/photo-1551632811-561732d1e306?w=600&q=80
+ *
+ * To use locally, download this image and place it here.
+ * Then import it in your component:
+ *   import 1551632811_5_jpg from '../assets/1551632811-5.jpg'
+ */
